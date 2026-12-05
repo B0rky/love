@@ -1,0 +1,14 @@
+{
+  "index.html": {
+    "bytes": 44898,
+    "sha256": "d9c111fe713311210e154e2cb9e4020a0cdf174999460d711b5844b0047a3329"
+  },
+  "assets/painting.png": {
+    "bytes": 3039593,
+    "sha256": "6e71749f4ce8664e1f925fc6bd595553d715c46f463f9e789f7d2439219da768"
+  },
+  "assets/museum-background.png": {
+    "bytes": 3761874,
+    "sha256": "72ec2679afbcbd6e2147dc23e9e618ec0026670f517786826ea453e567b41aa2"
+  }
+}
